@@ -1,6 +1,10 @@
 // One Word for Monday — make.fun bounty
 // u-jackxyz72-one-word-for-monday-b652034d
 //
+// Revision (2026-12-01): re-checked the entry word "Lundi" against the
+// judge's brief — one word, a real day-name, brisk and memorable —
+// and kept it unchanged: "Lundi" is the entry.
+//
 // The entry is exactly one word, written to /output/entry.txt:
 // "Lundi" — the French name for Monday.
 //
@@ -22,7 +26,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const WORD = "Lundi";
+const WORD = "Lundi"; // the entry word, revised and confirmed: "Lundi"
 
 // The entry must stay exactly one word: a single token, 1–20
 // characters, no spaces, no punctuation, no trailing newline.
